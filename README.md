@@ -1,16 +1,40 @@
-# React + Vite
+iTask - Daily Task Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, lightweight React to-do list application designed for effortless daily task management. Easily add, complete, edit, and delete tasks while keeping your workspace clutter-free.
 
-Currently, two official plugins are available:
+Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+• Add Tasks: Quickly create new tasks with built-in validation to prevent empty entries.
+• Mark as Complete: Check off finished tasks to track your daily progress.
+• Edit & Delete: Update existing tasks or remove items you no longer need.
+• Hide Completed Toggle: Declutter your active list with one click by hiding completed tasks, or reveal them anytime.
+• Automatic Local Storage: Tasks are automatically saved to your browser's localStorage, keeping your list intact across page reloads without requiring an account.
 
-## React Compiler
+Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+• Frontend: React (useState, useEffect hooks)
+• Unique ID Generation: uuid (uuidv4)
+• Storage: Browser localStorage API
+• Styling: CSS
 
-## Expanding the ESLint configuration
+Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Follow these steps to run the project locally on your machine.
+
+Prerequisites
+
+Make sure you have Node.js installed on your system.
+
+
+Project Structure
+
+Show Code
+Download diagram SVG
+
+Contributing
+
+Contributions, issues, and feature requests are welcome! Feel free to fork the repository and submit a pull request.
+
+License
+
+This project is open source and available under the MIT License.
