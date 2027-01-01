@@ -1,0 +1,144 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background-color: #f5f5f5;
+  margin: auto;
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  color: #fff;
+  padding: 10px 20px;
+}
+.completed {
+  text-decoration: line-through;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px 10px;
+  border-radius: 50px;
+  gap: 5px;
+  font-weight: bold;
+}
+
+a.active {
+  color: red;
+  padding-bottom: 5px;
+  border-bottom: 2px solid red;
+}
+.taskPage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px 20%;
+}
+.task-list{
+  display: flex;
+  flex-direction: column;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.input {
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+.addBtn {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.task-item {
+  width: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  gap: 10px;
+}
+.action-btns {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  border: 2px solid #333;
+  border-radius: 4px;
+  background-color: #fff;
+  cursor: pointer;
+}
+
+.saveBtn {
+  color: #4caf50;
+  border: 1px solid #4caf50;
+  background-color: rgba(76, 175, 80, 0.1);
+  size: 20;
+}
+
+.editBtn {
+  color: #1f2428;
+  border: 1px solid #1f2428;
+  background-color: rgba(31, 36, 40, 0.1);
+  size: 20;
+}
+
+.deleteBtn {
+  border: 1px solid #dc3545;
+  background-color: rgba(220, 53, 70, 0.1);
+  color: #dc3545;
+}
+
+.noTask {
+  font-size: 18px;
+  color: #666;
+  margin-top: 20px;
+}
+
+.toggleHide {
+  display: flex;
+  align-self: center;
+  margin-top: 10px;
+  color: #277f2a;
+  border: 1px solid #4caf50;
+  background-color: rgba(76, 175, 80, 0.1);
+}
